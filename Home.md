@@ -1,3 +1,4 @@
 Welcome to the misskey wiki!
 
-https://about.misskey.xyz/
+See:
+http://zawazawa.jp/misskey/
