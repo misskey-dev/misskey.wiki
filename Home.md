@@ -1,4 +1,6 @@
 Welcome to the misskey wiki!
 
-See:
+## See
+https://ja.mstdn.wiki/Misskey
+
 http://zawazawa.jp/misskey/
