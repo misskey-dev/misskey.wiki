@@ -1,6 +1,6 @@
 # Welcome to the Misskey wiki!
 
-This wiki summarizes findings that will be useful in the development of Misskey. Anyone can add or edit the pages, so please feel free to share your tips as well!
+This wiki organizes some tips that will be useful in the development of Misskey. Anyone can add or edit the pages, so please feel free to share your tips as well!
 
 ## Differences with Misskey Hub
 
